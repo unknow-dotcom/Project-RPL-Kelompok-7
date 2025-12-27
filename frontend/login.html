@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Aplikasi Kas Kelas</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-box">
+            <div class="login-header">
+                <div class="logo">
+                    <i class="fas fa-cash-register"></i>
+                    <h1>Kas Kelas</h1>
+                </div>
+                <p class="subtitle">Masuk ke sistem pengelolaan keuangan kelas</p>
+            </div>
+            
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="username">
+                        <i class="fas fa-user"></i> Username
+                    </label>
+                    <input type="text" id="username" class="form-control" 
+                           placeholder="Masukkan username" required
+                           value="admin">
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">
+                        <i class="fas fa-lock"></i> Password
+                    </label>
+                    <input type="password" id="password" class="form-control" 
+                           placeholder="Masukkan password" required
+                           value="admin123">
+                    <div class="password-info">
+                        <small>Default: admin / admin123</small>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <button type="submit" class="btn btn-login">
+                        <i class="fas fa-sign-in-alt"></i> Masuk
+                    </button>
+                </div>
+                
+                <div class="login-footer">
+                    <p><strong>Demo Accounts:</strong></p>
+                    <div class="demo-accounts">
+                        <div class="account">
+                            <span class="badge admin">Admin</span>
+                            <span>admin / admin123</span>
+                        </div>
+                        <div class="account">
+                            <span class="badge guru">Guru</span>
+                            <span>guru / admin123</span>
+                        </div>
+                        <div class="account">
+                            <span class="badge bendahara">Bendahara</span>
+                            <span>bendahara / admin123</span>
+                        </div>
+                    </div>
+                </div>
+            </form>
+            
+            <div class="app-info">
+                <h3><i class="fas fa-info-circle"></i> Tentang Aplikasi</h3>
+                <p>Aplikasi Kas Kelas membantu Anda mengelola:</p>
+                <ul>
+                    <li><i class="fas fa-check"></i> Pemasukan & Pengeluaran</li>
+                    <li><i class="fas fa-check"></i> Saldo Otomatis</li>
+                    <li><i class="fas fa-check"></i> Filter Bulanan</li>
+                    <li><i class="fas fa-check"></i> Export Data</li>
+                </ul>
+            </div>
+        </div>
+        
+        <footer class="login-footer-page">
+            <p>Aplikasi Kas Kelas &copy; 2024 - Sistem Pengelolaan Keuangan Kelas Digital</p>
+        </footer>
+    </div>
+    
+    <script src="js/auth.js"></script>
+</body>
+</html>
